@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "269236580106",
+    "project_id": "bottomnav-5cfe7",
+    "storage_bucket": "bottomnav-5cfe7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:269236580106:android:2c700f3ef135bb37afd4f3",
+        "android_client_info": {
+          "package_name": "com.example.bottonnav"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwu2bmrOMhbwgXzLxDkep7Xy6suw_IHsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
